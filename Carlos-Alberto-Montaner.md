@@ -1,4 +1,4 @@
-**# Carlos Alberto Montaner**
+** Carlos Alberto Montaner**
 
 Carlos Alberto Montaner nació en La Habana en 1943 y se convirtió en uno de los escritores y periodistas cubanos más conocidos del exilio. Su relación con la literatura y el periodismo comenzó desde muy joven.
 
@@ -13,7 +13,7 @@ A lo largo de su trayectoria recibió diversos reconocimientos por su labor peri
 
 Carlos Alberto Montaner murió en Madrid en 2023, a los 80 años. Su extensa obra literaria y periodística forma parte de la historia intelectual y cultural del exilio cubano.
 
-**# Cronología de Carlos Alberto Montaner**
+** Cronología de Carlos Alberto Montaner**
 
 - 1943 — Nace en La Habana, Cuba.
 - 1960 — Es detenido por actividades de oposición y condenado a 20 años de prisión.
@@ -25,19 +25,19 @@ Carlos Alberto Montaner murió en Madrid en 2023, a los 80 años. Su extensa obr
 - 2000–2020 — Continúa publicando libros, ensayos y artículos sobre Cuba, América Latina, política y libertad.
 - 2023 — Muere en Madrid a los 80 años.
 
-**# Principales obras de Carlos Alberto Montaner**
+** Principales obras de Carlos Alberto Montaner**
 
-## **Novela**
+**Novela**
 
 - Perromundo — Novela que aborda la experiencia del exilio y las circunstancias políticas que marcaron a su generación.
 - 1898: La trama — Novela de contexto histórico centrada en los acontecimientos relacionados con España, Cuba y el final del siglo XIX.
 
-**## Ensayo**
+**Ensayo**
 
 - Viaje al corazón de Cuba — Análisis de la historia, la sociedad y la realidad política cubana.
 - Las raíces torcidas de América Latina — Ensayo dedicado a examinar la evolución histórica y política de América Latina.
 - La libertad y sus enemigos — Reflexión sobre la libertad, el autoritarismo y las ideas políticas.
 
-**## Ensayo político**
+**Ensayo político**
 
 - Manual del perfecto idiota latinoamericano — Obra escrita junto con Plinio Apuleyo Mendoza y Álvaro Vargas Llosa que analiza críticamente determinadas ideas políticas latinoamericanas.
