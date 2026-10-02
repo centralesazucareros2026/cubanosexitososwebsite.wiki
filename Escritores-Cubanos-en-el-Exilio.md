@@ -4,7 +4,7 @@
 * [[Guillermo Cabrera Infante]]
 * [[Armando H. Díaz]]
 * [[Enrique Labrador Ruiz]]
-* [[Carlos Alberto Montaner
+* [[Carlos Alberto Montaner]]
 * [[Herberto Padilla]]
 * [[Edmundo Pina Machín]]
 * [[Severo Sarduy]]
