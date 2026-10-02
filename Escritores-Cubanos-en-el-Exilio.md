@@ -1,7 +1,7 @@
 * [[Juan Arcocha]]
 * [[Reynaldo Arenas]]
 * [[Gastón Baquero]]
-* [[Guillermo Cabrera Infante
+* [[Guillermo Cabrera Infante]]
 * [[Armando H. Díaz]]
 * [[Enrique Labrador Ruiz]]
 * [[Carlos Alberto Montaner
