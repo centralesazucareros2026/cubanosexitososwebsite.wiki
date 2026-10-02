@@ -1,4 +1,4 @@
-Heberto Padilla
+**Heberto Padilla**
 
 Heberto Padilla fue un poeta, escritor, periodista y profesor cubano. Nació en Puerta de Golpe, Pinar del Río, Cuba, el 20 de enero de 1932, y murió en Auburn, Alabama, Estados Unidos, el 25 de septiembre de 2000. Formó parte de la llamada Generación del 50 y desarrolló una obra poética y narrativa que ocupa un lugar destacado en la literatura cubana del siglo XX.
 
