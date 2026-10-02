@@ -1,5 +1,3 @@
-![alt](url)
-
 <footer>
     <img src="glmf.jpg"
          alt="Cubanos Exitosos en el Mundo"
