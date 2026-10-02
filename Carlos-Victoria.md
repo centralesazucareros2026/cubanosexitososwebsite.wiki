@@ -1,4 +1,4 @@
-Carlos Victoria
+**Carlos Victoria**
 
 Carlos Victoria fue un escritor y periodista cubano, reconocido principalmente por su obra narrativa. Nació en Camagüey, Cuba, en 1950, y murió en Hialeah, Florida, el 12 de octubre de 2007. Su producción literaria estuvo estrechamente vinculada a la experiencia cubana y al exilio, y su obra forma parte de la narrativa cubana desarrollada fuera de la isla durante las últimas décadas del siglo XX.
 
