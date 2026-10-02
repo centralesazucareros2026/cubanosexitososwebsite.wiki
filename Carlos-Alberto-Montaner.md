@@ -13,7 +13,7 @@ A lo largo de su trayectoria recibió diversos reconocimientos por su labor peri
 
 Carlos Alberto Montaner murió en Madrid en 2023, a los 80 años. Su extensa obra literaria y periodística forma parte de la historia intelectual y cultural del exilio cubano.
 
-** Cronología de Carlos Alberto Montaner**
+**Cronología de Carlos Alberto Montaner**
 
 - 1943 — Nace en La Habana, Cuba.
 - 1960 — Es detenido por actividades de oposición y condenado a 20 años de prisión.
@@ -25,7 +25,7 @@ Carlos Alberto Montaner murió en Madrid en 2023, a los 80 años. Su extensa obr
 - 2000–2020 — Continúa publicando libros, ensayos y artículos sobre Cuba, América Latina, política y libertad.
 - 2023 — Muere en Madrid a los 80 años.
 
-** Principales obras de Carlos Alberto Montaner**
+**Principales obras de Carlos Alberto Montaner**
 
 **Novela**
 
