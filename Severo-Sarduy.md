@@ -1,8 +1,8 @@
-# Severo Sarduy
+Severo Sarduy
 
 Severo Sarduy fue un escritor, poeta, ensayista, dramaturgo, periodista y artista plástico cubano. Nació en Camagüey, Cuba, el 25 de febrero de 1937, y murió en París, Francia, el 8 de junio de 1993. Desarrolló la mayor parte de su trayectoria intelectual y artística en Francia, donde se relacionó con importantes escritores, artistas y pensadores europeos y latinoamericanos. El Instituto Cervantes lo considera una de las figuras más singulares de la cultura hispánica del siglo XX.
 
-## Primeros años y formación
+Primeros años y formación
 
 Sarduy nació en Camagüey en 1937. Durante su adolescencia cursó estudios de Bachillerato en Ciencias y Letras y comenzó a relacionarse con grupos literarios de su ciudad.
 
@@ -12,7 +12,7 @@ En 1956 se trasladó a La Habana para estudiar Medicina. Sus estudios fueron int
 
 Durante esos años estableció amistad con Virgilio Piñera y colaboró con publicaciones como *Ciclón*, *Carteles*, *El Mundo* y *Diario de la Marina*. También se relacionó con el grupo de artistas plásticos conocido como **Los Once**.
 
-## Llegada a Europa
+Llegada a Europa
 
 En 1960 viajó a París, ciudad en la que terminaría estableciéndose definitivamente.
 
@@ -20,7 +20,7 @@ En Francia trabajó como lector de español para la editorial Éditions du Seuil
 
 Sarduy se vinculó al grupo **Tel Quel**, relacionado con el estructuralismo y con las nuevas corrientes de pensamiento y crítica literaria de la Francia de los años sesenta. También estableció relaciones intelectuales con figuras como Roland Barthes, François Wahl y Jacques Lacan.
 
-## Literatura y experimentación
+Literatura y experimentación
 
 La obra de Sarduy se caracterizó por una intensa experimentación con el lenguaje, la estructura narrativa y las formas artísticas.
 
