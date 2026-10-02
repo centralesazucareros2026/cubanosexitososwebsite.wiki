@@ -1,4 +1,4 @@
-Severo Sarduy
+**Severo Sarduy**
 
 Severo Sarduy fue un escritor, poeta, ensayista, dramaturgo, periodista y artista plástico cubano. Nació en Camagüey, Cuba, el 25 de febrero de 1937, y murió en París, Francia, el 8 de junio de 1993. Desarrolló la mayor parte de su trayectoria intelectual y artística en Francia, donde se relacionó con importantes escritores, artistas y pensadores europeos y latinoamericanos. El Instituto Cervantes lo considera una de las figuras más singulares de la cultura hispánica del siglo XX.
 
