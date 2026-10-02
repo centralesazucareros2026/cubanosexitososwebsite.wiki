@@ -1,4 +1,4 @@
-** Carlos Alberto Montaner**
+**Carlos Alberto Montaner**
 
 Carlos Alberto Montaner nació en La Habana en 1943 y se convirtió en uno de los escritores y periodistas cubanos más conocidos del exilio. Su relación con la literatura y el periodismo comenzó desde muy joven.
 
