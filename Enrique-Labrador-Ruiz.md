@@ -1,4 +1,4 @@
-Enrique Labrador Ruiz
+**Enrique Labrador Ruiz**
 
 Enrique Labrador Ruiz fue un escritor, novelista, cuentista y periodista cubano. Nació en Sagua la Grande, Las Villas, Cuba, el 11 de mayo de 1902, y murió en Miami, Florida, en 1991. Su formación fue esencialmente autodidacta y desarrolló una extensa trayectoria en el periodismo y la literatura cubana.
 
