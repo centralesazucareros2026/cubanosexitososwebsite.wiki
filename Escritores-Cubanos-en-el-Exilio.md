@@ -1,3 +1,5 @@
+Escritores Cubanos en el Exilio
+
 * [[Juan Arcocha]]
 * [[Reynaldo Arenas]]
 * [[Gastón Baquero]]
